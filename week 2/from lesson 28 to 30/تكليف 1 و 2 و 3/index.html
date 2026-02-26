@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+    <!-- تكليف 1 -->
+    <form action="" method="get">
+        <div>
+            <label>token</label>
+            <input name="Token" type="hidden" value="b92f1fc2fce391ad7af633723afd3055">
+        </div>
+        <div>
+            <label>Email</label>
+            <input type="email" name="emial" value="o@o.com" disabled>
+        </div>
+        <div>
+            <label>Username</label>
+            <input type="text" name="username" autofocus required minlength="5" maxlength="20">
+        </div>
+        <input type="reset" value="Empty">
+        <input type="submit" value="Send">
+        <hr>
+        <!-- تكليف 2 -->
+        <label>skills</label>
+        <div>
+            <input id="pr" type="checkbox" name="skills" value="problem solving" ckecked>
+            <label for="pr">problem solving</label>
+        </div>
+        <div>
+            <input id="logic" type="checkbox" name="skills" value="logical thinking">
+            <label for="logic">logical thinking</label>
+        </div>
+        <div>
+            <input id="ad" type="checkbox" name="skills" value="Advanced search">
+            <label for="ad">Advanced search</label>
+        </div>
+        <div>
+            <input id="analysis" type="checkbox" name="skills" value="Analysis">
+            <label for="analysis">Analysis</label>
+        </div>
+        <div>
+            <input id="p" type="checkbox" name="skills" value="planning">
+            <label for="p">planning</label>
+        </div>
+        <br>
+        <label>Job</label>
+        <div>
+            <input id="front" type="radio" name="job" value="front-end" ckecked>
+            <label for="front">Frond_End Developer</label>
+        </div>
+        <div>
+            <input id="back" type="radio" name="job" value="back-end">
+            <label for="back">Back_End Developer</label>
+        </div>
+        <div>
+            <input id="business" type="radio" name="job" value="business analyst">
+            <label for="business">Business Analyst</label>
+        </div>
+        <div>
+            <input id="project" type="radio" name="job" value="project manager">
+            <label for="project">Project Manager</label>
+        </div>
+        <div>
+            <input id="scrum" type="radio" name="job" value="scrum master">
+            <label for="scrum">Scrum Master</label>
+        </div>
+        <hr>
+        <!-- تكليف 3 -->
+        <label for="book">Choose Book</label>
+        <select id="book">
+            <optgroup label="PHP">
+                <option>V5.0</option>
+                <option>V7.0</option>
+                <option>V8.0</option>
+            </optgroup>
+
+            <optgroup label="python">
+                <option>V2.0</option>
+                <option>V3.0</option>
+                <option>V3.9</option>
+            </optgroup>
+        </select>
+        <div>
+            <textarea name="brief" placeholder="Write Here Why You Want To Learn Programming"> </textarea>
+        </div>
+    </form>
+</body>
+
+</html>

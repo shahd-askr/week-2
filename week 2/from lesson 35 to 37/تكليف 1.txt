@@ -1,0 +1,8 @@
+1) <input type ="submit">
+2) h1
+3) h2
+4) <p>
+5) <html lang="en">
+6) 10 to 20 because of screen reader
+7) by adding attribute tab index 
+8) ARIA ==> accessable reach internet application 
